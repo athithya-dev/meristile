@@ -1,0 +1,4 @@
+.netlify/
+.agents/
+*.png
+node_modules/

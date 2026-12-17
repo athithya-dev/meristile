@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 132" fill="none" role="img" aria-label="Meristile Luxury Emblem">
+  <defs>
+    <!-- Sapphire Ribbon Gradients -->
+    <linearGradient id="sapphireMain" x1="14" y1="112" x2="86" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2889C8"/>
+      <stop offset="48%" stop-color="#144E86"/>
+      <stop offset="100%" stop-color="#092140"/>
+    </linearGradient>
+    <linearGradient id="sapphireFold" x1="36" y1="36" x2="78" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B9DE0"/>
+      <stop offset="55%" stop-color="#175B99"/>
+      <stop offset="100%" stop-color="#0A2547"/>
+    </linearGradient>
+    <linearGradient id="sapphireShadow" x1="16" y1="112" x2="54" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D75B2"/>
+      <stop offset="100%" stop-color="#081C36"/>
+    </linearGradient>
+
+    <!-- Burnished Champagne-Amber Gold Gradients -->
+    <linearGradient id="goldHandle" x1="48" y1="8" x2="114" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE49E"/>
+      <stop offset="45%" stop-color="#F2A92C"/>
+      <stop offset="100%" stop-color="#C85811"/>
+    </linearGradient>
+    <linearGradient id="goldMain" x1="102" y1="32" x2="142" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE08C"/>
+      <stop offset="48%" stop-color="#F5A623"/>
+      <stop offset="100%" stop-color="#D96514"/>
+    </linearGradient>
+    <linearGradient id="goldInner" x1="62" y1="88" x2="118" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B8450B"/>
+      <stop offset="55%" stop-color="#E77B19"/>
+      <stop offset="100%" stop-color="#F8BA3C"/>
+    </linearGradient>
+    <linearGradient id="goldDeepFacet" x1="106" y1="74" x2="144" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8C2A07"/>
+      <stop offset="100%" stop-color="#C74E11"/>
+    </linearGradient>
+    <linearGradient id="goldCrescent" x1="56" y1="98" x2="104" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E37C1A"/>
+      <stop offset="50%" stop-color="#F7BC46"/>
+      <stop offset="100%" stop-color="#D46013"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Twin Architectural Handle Arcs -->
+  <path d="M56 43 C54 20, 68 8, 84 8 C100 8, 111 21, 108 42 C105 32, 96 19, 83 18 C70 17, 60 28, 56 43 Z" fill="url(#goldHandle)"/>
+  <path d="M52 46 C50 24, 64 11, 80 11 C95 11, 105 22, 104 38 C100 28, 91 20, 80 20 C68 20, 58 31, 52 46 Z" fill="url(#goldInner)" opacity="0.9"/>
+
+  <!-- Bottom Crescent Base -->
+  <path d="M57 96 C66 108, 94 108, 103 96 C95 116, 65 116, 57 96 Z" fill="url(#goldCrescent)"/>
+
+  <!-- Right Golden-Amber Ribbon Wing -->
+  <!-- Inner sweeping ribbon from valley up to right crest -->
+  <path d="M62 79 C75 88, 91 74, 105 40 C110 29, 121 30, 125 42 L144 102 C146 109, 141 114, 133 114 L120 114 C115 114, 112 110, 110 105 L99 69 C88 86, 73 91, 62 79 Z" fill="url(#goldMain)"/>
+  <!-- Inner deep facet under right fold -->
+  <path d="M107 66 L120 114 L134 114 C139 114, 142 112, 143 108 L113 55 C111 59, 109 62, 107 66 Z" fill="url(#goldDeepFacet)" opacity="0.88"/>
+  <!-- Upper inner golden ribbon curve -->
+  <path d="M63 78 C77 72, 93 54, 105 38 C109 32, 115 31, 120 34 C112 37, 106 46, 99 61 C88 81, 74 86, 63 78 Z" fill="url(#goldInner)"/>
+
+  <!-- Left Sapphire-Midnight Ribbon Wing (Overlaps smoothly in center valley) -->
+  <!-- Left outer leg -->
+  <path d="M16 103 L36 41 C40 29, 53 28, 60 39 L80 68 C87 58, 97 44, 108 35 C97 53, 86 71, 78 78 C72 83, 66 83, 61 77 L48 58 L37 105 C35 111, 31 114, 25 114 L21 114 C16 114, 14 109, 16 103 Z" fill="url(#sapphireMain)"/>
+  <!-- Left leg faceted highlight -->
+  <path d="M16 103 L36 41 C38 35, 42 32, 46 32 L28 114 L21 114 C16 114, 14 109, 16 103 Z" fill="url(#sapphireShadow)" opacity="0.65"/>
+  <!-- Sculpted V-fold crest -->
+  <path d="M36 41 C40 29, 53 28, 60 39 L78 65 L71 80 C67 82, 63 80, 59 75 L46 56 L36 41 Z" fill="url(#sapphireFold)"/>
+</svg>
