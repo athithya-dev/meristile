@@ -779,6 +779,55 @@
         </div>
       </div>
 
+      <div class="footer-message-box" id="contact-box">
+        <div class="footer-msg-intro">
+          <span class="eyebrow"><span class="eyebrow-line"></span>DIRECT CONCIERGE</span>
+          <h3 class="footer-msg-title">Send Us a <em>Message.</em></h3>
+          <p class="footer-msg-copy">
+            Looking for a specific style, designer piece, or auction detail? Leave your name, mobile number, and message — delivered directly to <a href="mailto:meristile2026@gmail.com" class="inline-mail-link">meristile2026@gmail.com</a>.
+          </p>
+        </div>
+
+        <form
+          name="concierge-message"
+          id="footer-message-form"
+          class="footer-msg-form"
+          method="POST"
+          data-netlify="true"
+          netlify-honeypot="bot-field"
+          novalidate
+        >
+          <input type="hidden" name="form-name" value="concierge-message" />
+          <input type="hidden" name="subject" value="New Customer Inquiry from %{siteName} (%{submissionId})" />
+          <p class="sr-only">
+            <label>Don’t fill this out if you’re human: <input name="bot-field" /></label>
+          </p>
+
+          <div class="footer-msg-row">
+            <div class="footer-field">
+              <label for="msg-name">Customer Name</label>
+              <input type="text" id="msg-name" name="customer_name" placeholder="Your full name" required autocomplete="name" />
+            </div>
+            <div class="footer-field">
+              <label for="msg-mobile">Mobile Number</label>
+              <input type="tel" id="msg-mobile" name="customer_mobile" placeholder="+44 7700 900077" required autocomplete="tel" />
+            </div>
+          </div>
+
+          <div class="footer-field">
+            <label for="msg-body">Custom Message</label>
+            <textarea id="msg-body" name="customer_message" rows="3" placeholder="Tell us what you’re looking for or ask about our upcoming live auction..." required></textarea>
+          </div>
+
+          <div class="footer-msg-actions">
+            <button type="submit" class="btn-luxury magnetic-btn" id="msg-submit-btn" data-cursor="SEND">
+              <span>Send Message</span>
+            </button>
+            <p class="footer-msg-feedback" id="footer-msg-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+
       <div class="footer-bottom">
         <p>&copy; 2026 MERISTILE™. All Rights Reserved.</p>
         <div class="footer-right-meta">

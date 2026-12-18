@@ -1893,6 +1893,116 @@ button {
   color: var(--gold);
 }
 
+/* Footer Customer Message Box */
+.footer-message-box {
+  margin-top: 40px;
+  padding: clamp(26px, 3.8vw, 44px);
+  border-radius: 8px;
+  border: 1px solid var(--border-gold);
+  background: linear-gradient(135deg, #ffffff 0%, var(--bg-cream) 100%);
+  box-shadow: var(--shadow-card);
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: start;
+  gap: clamp(24px, 4vw, 52px);
+}
+
+.footer-msg-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3.2vw, 2.7rem);
+  font-weight: 400;
+  line-height: 1.08;
+  color: var(--ink-primary);
+  margin-top: 12px;
+}
+
+.footer-msg-title em {
+  font-style: italic;
+  background: linear-gradient(135deg, var(--gold-bright) 0%, var(--gold) 52%, var(--gold-amber) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.footer-msg-copy {
+  margin-top: 12px;
+  font-size: 0.92rem;
+  color: var(--ink-secondary);
+  line-height: 1.72;
+  max-width: 42ch;
+}
+
+.footer-msg-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.footer-msg-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.footer-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.footer-field label {
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.footer-field input,
+.footer-field textarea {
+  width: 100%;
+  border-radius: 6px;
+  border: 1px solid var(--border-gold);
+  background: var(--bg-white);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  padding: 12px 15px;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  resize: vertical;
+}
+
+.footer-field input::placeholder,
+.footer-field textarea::placeholder {
+  color: var(--ink-muted);
+}
+
+.footer-field input:focus,
+.footer-field textarea:focus {
+  border-color: var(--ink-primary);
+  box-shadow: 0 0 0 3px rgba(184, 132, 44, 0.14);
+}
+
+.footer-msg-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 4px;
+}
+
+.footer-msg-feedback {
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--sapphire);
+  min-height: 20px;
+}
+
+.footer-msg-feedback.is-error {
+  color: #b5342b;
+}
+
 .footer-bottom {
   padding-top: 26px;
   display: flex;
@@ -1979,7 +2089,8 @@ button {
   }
   .lookbook-feature,
   .auction-split,
-  .vip-card {
+  .vip-card,
+  .footer-message-box {
     grid-template-columns: 1fr;
   }
   .evening-grid {
@@ -2100,8 +2211,15 @@ button {
     height: 36px;
     flex-shrink: 0;
   }
-  .evening-grid {
+  .evening-grid,
+  .footer-msg-row {
     grid-template-columns: 1fr;
+  }
+  .footer-message-box {
+    padding: 22px 18px;
+  }
+  .footer-msg-actions .btn-luxury {
+    width: 100%;
   }
   .announcement-bar {
     font-size: 0.58rem;

@@ -180,6 +180,77 @@
   }
 
   /* ------------------------------------------------------------------------
+     5B. FOOTER CUSTOMER MESSAGE FORM (NETLIFY FORMS -> meristile2026@gmail.com)
+  ------------------------------------------------------------------------ */
+  function initFooterMessageForm() {
+    const form = document.getElementById('footer-message-form');
+    const nameInput = document.getElementById('msg-name');
+    const mobileInput = document.getElementById('msg-mobile');
+    const bodyInput = document.getElementById('msg-body');
+    const submitBtn = document.getElementById('msg-submit-btn');
+    const feedback = document.getElementById('footer-msg-feedback');
+    if (!form || !nameInput || !mobileInput || !bodyInput || !feedback) return;
+
+    const btnLabel = submitBtn ? submitBtn.querySelector('span') : null;
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      feedback.classList.remove('is-error');
+
+      const name = nameInput.value.trim();
+      const mobile = mobileInput.value.trim();
+      const message = bodyInput.value.trim();
+      const digitCount = mobile.replace(/\D/g, '').length;
+
+      if (name.length < 2) {
+        feedback.textContent = 'Please enter your name.';
+        feedback.classList.add('is-error');
+        nameInput.focus();
+        return;
+      }
+
+      if (digitCount < 7) {
+        feedback.textContent = 'Please enter a valid mobile number.';
+        feedback.classList.add('is-error');
+        mobileInput.focus();
+        return;
+      }
+
+      if (message.length < 3) {
+        feedback.textContent = 'Please enter your message.';
+        feedback.classList.add('is-error');
+        bodyInput.focus();
+        return;
+      }
+
+      if (submitBtn) submitBtn.disabled = true;
+      if (btnLabel) btnLabel.textContent = 'Sending...';
+
+      try {
+        const res = await fetch('/', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+          body: new URLSearchParams(new FormData(form)).toString()
+        });
+
+        if (!res.ok) {
+          throw new Error(`HTTP ${res.status}`);
+        }
+
+        form.reset();
+        feedback.textContent = `Thank you, ${name}. Your message has been sent to meristile2026@gmail.com.`;
+        showToast('Message sent to Meristile Concierge.');
+      } catch (err) {
+        feedback.textContent = 'Could not send right now. Please write directly to meristile2026@gmail.com.';
+        feedback.classList.add('is-error');
+      } finally {
+        if (submitBtn) submitBtn.disabled = false;
+        if (btnLabel) btnLabel.textContent = 'Send Message';
+      }
+    });
+  }
+
+  /* ------------------------------------------------------------------------
      6. MANIFESTO WORD SPLITTER
   ------------------------------------------------------------------------ */
   function prepareManifestoWords() {
@@ -695,6 +766,7 @@
     initSaveTheDate();
     initInteractions();
     initVipForm();
+    initFooterMessageForm();
     initMotion();
   });
 })();
